@@ -1,10 +1,10 @@
 # Fantasy Front Office briefing: Get Shucked
-League: The Gridiron Throne | Week 12 | Updated 2026-11-29 02:44 UTC
+League: The Gridiron Throne | Week 12 | Updated 2026-11-29 18:56 UTC
 Scoring: PPR | Starting slots: QB x1, RB x2, WR x2, TE x1, D/ST x1, K x1, RB/WR/TE x1 | Bench 7
 Values: 'val' = market trade value (FantasyCalc, injury-adjusted). 'ROS' = projected points per game rest of season. 'wk' = this week's projection.
 
 ## This week's matchup
-vs Kelce's McBride: projected 127.0 to 107.3
+vs Kelce's McBride: projected 132.4 to 109.7
 
 ## Standings
 1. Big Al 10-1 (PF 1515.7)
@@ -22,308 +22,306 @@ vs Kelce's McBride: projected 127.0 to 107.3
 
 ## Lineup recommendations (gain 6.7 pts)
 - Start Brenton Strange (9.3) over Colston Loveland (2.6)
-- Alert: Colston Loveland (TE, CHI) | wk 2.6 | ROS 7.7/g | val 2237 | STATUS DOUBTFUL | last games 9.4/11.9/-0.5
-- Alert: Mike Evans (WR, SF) | wk 11.5 | ROS 14.4/g | val 2920 | STATUS QUESTIONABLE - Achilles Tendinitis | last games 0.0/0.0/22.9 | PROTECTED: Scored 22.9 last game
+- Alert: Colston Loveland (TE, CHI) | wk 2.6 | ROS 7.7/g | val 2094 | STATUS DOUBTFUL | last games 9.4/11.9/-0.5
+- Alert: Mike Evans (WR, SF) | wk 11.3 | ROS 14.3/g | val 2918 | STATUS QUESTIONABLE - Achilles Tendinitis | last games 0.0/0.0/22.9 | PROTECTED: Scored 22.9 last game
 
 ## Waiver targets
-- Stream this week: Deshaun Watson (QB, CLE) | wk 19.9 | ROS 16.1/g | val 258 | adds 48h 339568 | drop Browns D/ST | ROS gain 0.0 | wk gain -2.4
-- Stream this week: Sam Darnold (QB, SEA) | wk 12.5 | ROS 13.1/g | val 228 | adds 48h 46653 | drop Browns D/ST | ROS gain 0.0 | wk gain -2.8
-- Stream this week: Evan Engram (TE, DEN) | wk 6.6 | ROS 5.9/g | val 393 | adds 48h 44192 | drop Browns D/ST | ROS gain 0.0 | wk gain -2.8
-- Stream this week: Hunter Henry (TE, NE) | wk 7.1 | ROS 7.3/g | val 156 | adds 48h 23721 | drop Browns D/ST | ROS gain 0.0 | wk gain -2.8
-- Stream this week: Mark Andrews (TE, BAL) | wk 6.8 | ROS 6.9/g | val 350 | adds 48h 18738 | drop Browns D/ST | ROS gain 0.0 | wk gain -2.8
+- Stream this week: Sam Darnold (QB, SEA) | wk 12.1 | ROS 13.1/g | val 289 | adds 48h 59400 | drop Browns D/ST | ROS gain 0.0 | wk gain -2.9
+- Stream this week: Hunter Henry (TE, NE) | wk 7.1 | ROS 7.3/g | val 126 | adds 48h 57936 | drop Browns D/ST | ROS gain 0.0 | wk gain -2.9
+- Stream this week: Mark Andrews (TE, BAL) | wk 6.8 | ROS 6.9/g | val 397 | adds 48h 32868 | drop Browns D/ST | ROS gain 0.0 | wk gain -2.9
+- Stream this week: Jerry Jeudy (WR, CLE) | wk 8.1 | ROS 5.0/g | val 343 | adds 48h 29790 | drop Browns D/ST | ROS gain 0.0 | wk gain -2.9
 
 ## Trade ideas (engine-generated)
-- [Accept] with F5 Bertnados: send Braelon Allen, Jordan Mason for T.J. Hockenson | my lineup +1.9 ppg | their lineup +0.0 ppg | value -138
-- [Lean accept] with F5 Bertnados: send Colston Loveland for T.J. Hockenson, Caleb Douglas | my lineup +1.9 ppg | their lineup +0.0 ppg | value -381
-- [Lean accept] with F5 Bertnados: send Bijan Robinson for Brock Bowers, Rome Odunze | my lineup +1.7 ppg | their lineup +0.2 ppg | value -1702
-- [Lean accept] with Delbane Longschlong: send Mike Evans for DeVonta Smith | my lineup +1.0 ppg | their lineup -1.0 ppg | value -603
-- [Accept] with Delbane Longschlong: send Mike Evans for DeVonta Smith, Keenan Allen | my lineup +1.0 ppg | their lineup -1.0 ppg | value -35
-- [Accept] with Delbane Longschlong: send Mike Evans for DeVonta Smith, Tre Tucker | my lineup +1.0 ppg | their lineup -1.0 ppg | value -221
-- [Lean accept] with The Joker: send Blake Corum, Colston Loveland for D'Andre Swift | my lineup +0.9 ppg | their lineup -1.0 ppg | value -251
-- [Lean accept] with Get Kirked: send Breece Hall, Jaylen Waddle for Chase Brown | my lineup +0.9 ppg | their lineup -0.9 ppg | value -820
-- [Lean accept] with Get Kirked: send Breece Hall, Braelon Allen for Chase Brown | my lineup +0.9 ppg | their lineup -0.9 ppg | value -481
-- [Lean accept] with Get Kirked: send Breece Hall, Jordan Mason for Chase Brown | my lineup +0.9 ppg | their lineup -0.9 ppg | value -380
-- [Lean accept] with The Joker: send Breece Hall, Colston Loveland for D'Andre Swift | my lineup +0.8 ppg | their lineup -0.9 ppg | value -1133
-- [Lean accept] with The Joker: send Breece Hall, Jaylen Waddle for Derrick Henry | my lineup +0.8 ppg | their lineup -0.8 ppg | value -106
+- [Lean accept] with F5 Bertnados: send Jaylen Waddle, Braelon Allen for T.J. Hockenson | my lineup +2.2 ppg | their lineup +0.0 ppg | value -428
+- [Lean accept] with F5 Bertnados: send Jaylen Waddle, Jordan Mason for T.J. Hockenson | my lineup +2.2 ppg | their lineup +0.0 ppg | value -365
+- [Accept] with F5 Bertnados: send Braelon Allen, Jordan Mason for T.J. Hockenson | my lineup +2.2 ppg | their lineup +0.0 ppg | value -108
+- [Lean accept] with Tanking for Tua: send Bijan Robinson for Chuba Hubbard, Travis Etienne Jr. | my lineup +0.9 ppg | their lineup -0.9 ppg | value -1241
+- [Lean accept] with Tanking for Tua: send Bijan Robinson for Chuba Hubbard, David Montgomery | my lineup +0.9 ppg | their lineup -0.9 ppg | value -1248
+- [Lean accept] with Tanking for Tua: send Bijan Robinson for Chuba Hubbard, Jadarian Price | my lineup +0.9 ppg | their lineup -0.9 ppg | value -1675
+- [Lean accept] with The Joker: send Bijan Robinson for Derrick Henry, Isaiah Likely | my lineup +0.8 ppg | their lineup -0.8 ppg | value -1035
+- [Lean accept] with The Joker: send Blake Corum, Colston Loveland for D'Andre Swift | my lineup +0.7 ppg | their lineup -1.0 ppg | value -86
+- [Lean accept] with Get Kirked: send Bijan Robinson for Ja'Marr Chase | my lineup +0.6 ppg | their lineup -0.6 ppg | value -127
+- [Lean accept] with Get Kirked: send Bijan Robinson, Jaylen Waddle for Ja'Marr Chase | my lineup +0.6 ppg | their lineup -0.6 ppg | value -1127
+- [Lean accept] with Get Kirked: send Bijan Robinson, Braelon Allen for Ja'Marr Chase | my lineup +0.6 ppg | their lineup -0.6 ppg | value -870
 
 ## Value movers (rostered players)
-- Chris Rodriguez Jr. (Rippin Darts in the Hamptons): 305 -> 948 (+211%) since 2026-11-22
-- Jakobi Meyers (The Joker): 314 -> 806 (+157%) since 2026-11-22
-- Antonio Williams (George's Fight Night): 454 -> 994 (+119%) since 2026-11-22
-- Mack Hollins (Rippin Darts in the Hamptons): 869 -> 11 (-99%) since 2026-11-22
-- Romeo Doubs (F5 Bertnados): 323 -> 8 (-98%) since 2026-11-22
-- Rachaad White (Get Kirked): 604 -> 215 (-64%) since 2026-11-22
-- Brian Thomas Jr. (Delbane Longschlong): 404 -> 176 (-56%) since 2026-11-22
-- Ladd McConkey (Kelce's McBride): 1040 -> 1608 (+55%) since 2026-11-22
-- Courtland Sutton (Kelce's McBride): 362 -> 170 (-53%) since 2026-11-22
-- A.J. Brown (Rippin Darts in the Hamptons): 877 -> 423 (-52%) since 2026-11-22
-- Khalil Shakir (Get Kirked): 366 -> 555 (+52%) since 2026-11-22
-- Treylon Burks (Team Underdog): 838 -> 409 (-51%) since 2026-11-22
-- Dalton Kincaid (The Joker): 555 -> 819 (+48%) since 2026-11-22
-- Emmett Johnson (Big Al): 1650 -> 2390 (+45%) since 2026-11-22
-- Travis Kelce (big nosh): 1522 -> 2192 (+44%) since 2026-11-22
-- Kenny Gainwell (Get Kirked): 401 -> 577 (+44%) since 2026-11-22
-- Brock Bowers (F5 Bertnados): 4249 -> 6040 (+42%) since 2026-11-22
-- Jared Goff (Team Underdog): 1199 -> 1688 (+41%) since 2026-11-22
-- Aaron Jones Sr. (Delbane Longschlong): 787 -> 1112 (+41%) since 2026-11-22
-- Dak Prescott (Get Shucked): 1855 -> 2620 (+41%) since 2026-11-22
+- Jakobi Meyers (The Joker): 314 -> 964 (+207%) since 2026-11-22
+- Chris Rodriguez Jr. (Rippin Darts in the Hamptons): 305 -> 866 (+184%) since 2026-11-22
+- Antonio Williams (George's Fight Night): 454 -> 963 (+112%) since 2026-11-22
+- Mack Hollins (Rippin Darts in the Hamptons): 869 -> 12 (-99%) since 2026-11-22
+- Romeo Doubs (F5 Bertnados): 323 -> 7 (-98%) since 2026-11-22
+- Rachaad White (Get Kirked): 604 -> 199 (-67%) since 2026-11-22
+- Ladd McConkey (Kelce's McBride): 1040 -> 1731 (+66%) since 2026-11-22
+- Kenny Gainwell (Get Kirked): 401 -> 639 (+59%) since 2026-11-22
+- Courtland Sutton (Kelce's McBride): 362 -> 154 (-57%) since 2026-11-22
+- Khalil Shakir (Get Kirked): 366 -> 567 (+55%) since 2026-11-22
+- Dalton Kincaid (The Joker): 555 -> 832 (+50%) since 2026-11-22
+- Brian Thomas Jr. (Delbane Longschlong): 404 -> 214 (-47%) since 2026-11-22
+- Aaron Jones Sr. (Delbane Longschlong): 787 -> 1149 (+46%) since 2026-11-22
+- Dak Prescott (Get Shucked): 1855 -> 2675 (+44%) since 2026-11-22
+- DK Metcalf (The Joker): 1148 -> 654 (-43%) since 2026-11-22
+- Treylon Burks (Team Underdog): 838 -> 474 (-43%) since 2026-11-22
+- Travis Kelce (big nosh): 1522 -> 2155 (+42%) since 2026-11-22
+- Matthew Stafford (George's Fight Night): 794 -> 474 (-40%) since 2026-11-22
+- Emmett Johnson (Big Al): 1650 -> 2265 (+37%) since 2026-11-22
+- Jonah Coleman (Kelce's McBride): 3855 -> 5270 (+37%) since 2026-11-22
 
 ## All rosters
 
 ### Big Al (10-1)
-- [WR] CeeDee Lamb (WR, DAL) | wk 20.3 | ROS 21.7/g | val 8459 | last games 20.2/30.2/20.4
-- [BE] Kenneth Walker III (RB, KC) | wk 0.0 | ROS 16.9/g | val 6280 | STATUS OUT | last games 36.3/0.0/0.0
-- [WR] Zay Flowers (WR, BAL) | wk 14.7 | ROS 13.9/g | val 4081 | last games 5.3/11.4/16.4
-- [TE] George Kittle (TE, SF) | wk 12.5 | ROS 13.8/g | val 3669 | last games 9.8/13.4/18.4
-- [BE] Parker Washington (WR, JAX) | wk 0.0 | ROS 13.5/g | val 3404 | STATUS OUT | last games 14.1/28.2/18.3
-- [BE] Josh Jacobs (RB, GB) | wk 0.0 | ROS 11.0/g | val 2500 | STATUS OUT - Finger Surgery | last games 23.2/0.5/0.0
-- [RB] Emmett Johnson (RB, KC) | wk 17.6 | ROS 14.6/g | val 2390 | last games 35.1/24.3/19.6
-- [QB] Caleb Williams (QB, CHI) | wk 13.6 | ROS 16.4/g | val 2369 | STATUS QUESTIONABLE | last games 12.8/14.3/25.3
-- [RB] Ollie Gordon II (RB, MIA) | wk 14.0 | ROS 11.2/g | val 1698 | last games 7.4/15.5/8.7
-- [RB/WR/TE] Zach Charbonnet (RB, SEA) | wk 11.7 | ROS 10.7/g | val 1598 | last games 5.9/9.6/9.4
-- [BE] Emeka Egbuka (WR, TB) | wk 10.4 | ROS 8.6/g | val 1098 | last games 0.0/6.9/3.8
-- [BE] MarShawn Lloyd (RB, GB) | wk 5.3 | ROS 5.0/g | val 555 | last games 0.0/6.9/2.6
-- [K] Will Reichard (K, MIN) | wk 11.0 | ROS 9.9/g | val 222 | last games 9.0/12.0/3.0
-- [D/ST] Vikings D/ST (D/ST, MIN) | wk 6.4 | ROS 6.2/g | val 110 | last games 6.0/21.0/0.0
-- [BE] Lions D/ST (D/ST, DET) | wk 5.2 | ROS 4.8/g | val 75 | last games 10.0/13.0/6.0
-- [BE] Seth McGowan (RB, IND) | wk 0.0 | ROS 3.9/g | val 72 | STATUS OUT | last games 11.2/13.7/1.8
+- [WR] CeeDee Lamb (WR, DAL) | wk 20.3 | ROS 21.7/g | val 8472 | last games 20.2/30.2/20.4
+- [BE] Kenneth Walker III (RB, KC) | wk 0.0 | ROS 16.9/g | val 6295 | STATUS OUT | last games 36.3/0.0/0.0
+- [WR] Zay Flowers (WR, BAL) | wk 14.7 | ROS 13.6/g | val 4077 | last games 5.3/11.4/16.4
+- [TE] George Kittle (TE, SF) | wk 12.3 | ROS 13.8/g | val 3626 | last games 9.8/13.4/18.4
+- [BE] Parker Washington (WR, JAX) | wk 0.0 | ROS 13.5/g | val 3359 | STATUS OUT | last games 14.1/28.2/18.3
+- [BE] Josh Jacobs (RB, GB) | wk 0.0 | ROS 11.0/g | val 2593 | STATUS OUT - Finger Surgery | last games 23.2/0.5/0.0
+- [QB] Caleb Williams (QB, CHI) | wk 13.6 | ROS 16.4/g | val 2435 | STATUS QUESTIONABLE | last games 12.8/14.3/25.3
+- [RB] Emmett Johnson (RB, KC) | wk 17.6 | ROS 14.6/g | val 2265 | last games 35.1/24.3/19.6
+- [RB] Ollie Gordon II (RB, MIA) | wk 14.0 | ROS 11.0/g | val 1705 | last games 15.5/8.7/6.2
+- [RB/WR/TE] Zach Charbonnet (RB, SEA) | wk 11.6 | ROS 10.7/g | val 1650 | last games 5.9/9.6/9.4
+- [BE] Emeka Egbuka (WR, TB) | wk 10.4 | ROS 8.6/g | val 1058 | last games 0.0/6.9/3.8
+- [BE] MarShawn Lloyd (RB, GB) | wk 5.3 | ROS 5.0/g | val 558 | last games 0.0/6.9/2.6
+- [K] Will Reichard (K, MIN) | wk 11.0 | ROS 9.2/g | val 209 | last games 12.0/3.0/2.0
+- [D/ST] Vikings D/ST (D/ST, MIN) | wk 6.3 | ROS 6.8/g | val 132 | last games 21.0/0.0/12.0
+- [BE] Lions D/ST (D/ST, DET) | wk 5.2 | ROS 4.8/g | val 78 | last games 10.0/13.0/6.0
+- [BE] Seth McGowan (RB, IND) | wk 0.0 | ROS 3.9/g | val 53 | STATUS OUT | last games 11.2/13.7/1.8
 
 ### big nosh (6-5)
-- [RB] Christian McCaffrey (RB, SF) | wk 18.5 | ROS 22.5/g | val 8939 | last games 22.7/46.3/14.2
-- [RB/WR/TE] Malik Nabers (WR, NYG) | wk 16.5 | ROS 15.0/g | val 5827 | last games 9.3/7.4/18.5
-- [BE] Jaylen Warren (RB, PIT) | wk 14.8 | ROS 12.7/g | val 3250 | last games 9.1/4.9/5.6
-- [RB] Cam Skattebo (RB, NYG) | wk 17.4 | ROS 13.6/g | val 3110 | last games 0.0/27.2/5.8
-- [WR] DJ Moore (WR, BUF) | wk 12.4 | ROS 13.5/g | val 2310 | last games 19.4/23.1/3.5
-- [TE] Travis Kelce (TE, KC) | wk 11.5 | ROS 12.8/g | val 2192 | last games 5.0/25.4/11.1
-- [QB] Jayden Daniels (QB, WSH) | wk 22.0 | ROS 19.2/g | val 2047 | last games 14.6/20.8/17.1
-- [WR] Rashee Rice (WR, KC) | wk 11.1 | ROS 10.7/g | val 1852 | last games 13.2/11.3/3.9
-- [BE] Kaelon Black (RB, SF) | wk 6.4 | ROS 6.9/g | val 647 | last games 7.0/14.6/2.5
-- [BE] Rico Dowdle (RB, PIT) | wk 8.7 | ROS 8.0/g | val 516 | last games 5.4/7.4/6.4
-- [BE] Michael Mayer (TE, LV) | wk 5.7 | ROS 5.9/g | val 258 | last games 4.7/3.8/1.4
-- [K] Dominic Zvada (K, NYG) | wk 10.5 | ROS 10.3/g | val 236 | last games 17.0/2.0/15.0
-- [BE] Geno Smith (QB, NYJ) | wk 15.5 | ROS 14.0/g | val 179 | last games 7.4/5.9/19.4
-- [D/ST] Rams D/ST (D/ST, LAR) | wk 7.6 | ROS 6.4/g | val 115 | last games 11.0/16.0/12.0
-- [BE] Broncos D/ST (D/ST, DEN) | wk 5.5 | ROS 5.2/g | val 84 | last games 6.0/12.0/8.0
-- [BE] Xavier Legette (WR, CAR) | wk 0.0 | ROS 2.1/g | val 80 | last games 0.0/0.0/0.0
+- [RB] Christian McCaffrey (RB, SF) | wk 18.1 | ROS 22.5/g | val 9043 | last games 22.7/46.3/14.2
+- [RB/WR/TE] Malik Nabers (WR, NYG) | wk 16.5 | ROS 14.8/g | val 5888 | last games 7.4/18.5/8.4
+- [RB] Cam Skattebo (RB, NYG) | wk 17.4 | ROS 13.5/g | val 3211 | last games 27.2/5.8/1.4
+- [BE] Jaylen Warren (RB, PIT) | wk 14.8 | ROS 12.7/g | val 3204 | last games 9.1/4.9/5.6
+- [WR] DJ Moore (WR, BUF) | wk 12.4 | ROS 13.5/g | val 2170 | last games 19.4/23.1/3.5
+- [TE] Travis Kelce (TE, KC) | wk 11.5 | ROS 12.8/g | val 2155 | last games 5.0/25.4/11.1
+- [QB] Jayden Daniels (QB, WSH) | wk 22.0 | ROS 19.2/g | val 1947 | last games 14.6/20.8/17.1
+- [WR] Rashee Rice (WR, KC) | wk 11.1 | ROS 10.7/g | val 1942 | last games 13.2/11.3/3.9
+- [BE] Kaelon Black (RB, SF) | wk 6.3 | ROS 6.9/g | val 641 | last games 7.0/14.6/2.5
+- [BE] Rico Dowdle (RB, PIT) | wk 8.7 | ROS 8.0/g | val 486 | last games 5.4/7.4/6.4
+- [BE] Michael Mayer (TE, LV) | wk 7.5 | ROS 6.0/g | val 280 | last games 4.7/3.8/1.4
+- [K] Dominic Zvada (K, NYG) | wk 10.5 | ROS 9.5/g | val 219 | last games 2.0/15.0/7.0
+- [BE] Geno Smith (QB, NYJ) | wk 15.5 | ROS 13.5/g | val 180 | last games 5.9/19.4/3.7
+- [D/ST] Rams D/ST (D/ST, LAR) | wk 7.7 | ROS 6.4/g | val 121 | last games 11.0/16.0/12.0
+- [BE] Xavier Legette (WR, CAR) | wk 0.0 | ROS 2.1/g | val 93 | last games 0.0/0.0/0.0
+- [BE] Broncos D/ST (D/ST, DEN) | wk 5.5 | ROS 5.2/g | val 88 | last games 6.0/12.0/8.0
 
 ### Rippin Darts in the Hamptons (4-7)
-- [WR] Garrett Wilson (WR, NYJ) | wk 14.3 | ROS 12.3/g | val 3097 | last games 0.0/15.6/6.9
-- [RB] Saquon Barkley (RB, PHI) | wk 12.1 | ROS 9.5/g | val 2672 | STATUS QUESTIONABLE - Neck Stinger | last games 8.2/13.5/0.7
-- [RB] Rhamondre Stevenson (RB, NE) | wk 13.1 | ROS 11.3/g | val 1722 | last games 12.0/14.8/1.5
-- [BE] Josh Downs (WR, KC) | wk 8.3 | ROS 8.7/g | val 1284 | last games 15.3/9.9/2.3
-- [BE] Puka Nacua (WR, LAR) | wk 0.0 | ROS 11.2/g | val 994 | STATUS INJURY_RESERVE | last games 25.0/35.0/0.0
-- [BE] Chris Rodriguez Jr. (RB, JAX) | wk 15.6 | ROS 6.4/g | val 948 | last games 11.2/0.5/5.1
-- [QB] Kirk Cousins (QB, MIN) | wk 17.4 | ROS 15.5/g | val 845 | last games 12.6/15.4/7.4
-- [WR] Denzel Boston (WR, CLE) | wk 0.0 | ROS 10.5/g | val 819 | STATUS QUESTIONABLE | last games 9.7/15.8/2.6
-- [BE] A.J. Brown (WR, NE) | wk 0.0 | ROS 2.7/g | val 423 | STATUS INJURY_RESERVE - Hamstring | last games 0.0/0.0/4.7
-- [TE] Dallas Goedert (TE, PHI) | wk 7.1 | ROS 7.2/g | val 384 | STATUS QUESTIONABLE - Shoulder | last games 10.0/4.8/1.9
+- [WR] Garrett Wilson (WR, NYJ) | wk 14.3 | ROS 12.6/g | val 3049 | last games 15.6/6.9/5.2
+- [RB] Saquon Barkley (RB, PHI) | wk 12.1 | ROS 9.5/g | val 2641 | STATUS QUESTIONABLE - Neck Stinger | last games 8.2/13.5/0.7
+- [RB] Rhamondre Stevenson (RB, NE) | wk 13.1 | ROS 11.3/g | val 1792 | last games 12.0/14.8/1.5
+- [BE] Josh Downs (WR, KC) | wk 8.3 | ROS 8.7/g | val 1228 | last games 15.3/9.9/2.3
+- [BE] Puka Nacua (WR, LAR) | wk 0.0 | ROS 11.2/g | val 1152 | STATUS INJURY_RESERVE | last games 25.0/35.0/0.0
+- [QB] Kirk Cousins (QB, MIN) | wk 17.4 | ROS 14.7/g | val 877 | last games 15.4/7.4/5.9
+- [RB/WR/TE] Chris Rodriguez Jr. (RB, JAX) | wk 15.6 | ROS 6.7/g | val 866 | last games 0.5/5.1/13.6
+- [BE] Denzel Boston (WR, CLE) | wk 0.0 | ROS 10.5/g | val 846 | STATUS QUESTIONABLE | last games 9.7/15.8/2.6
+- [TE] Dallas Goedert (TE, PHI) | wk 7.1 | ROS 7.2/g | val 371 | STATUS QUESTIONABLE - Shoulder | last games 10.0/4.8/1.9
+- [BE] Dylan Sampson (RB, CLE) | wk 11.5 | ROS 9.4/g | val 298 | last games 12.9/7.8/7.7
 - [BE] Pat Bryant (WR, DEN) | wk 6.6 | ROS 8.0/g | val 297 | last games 15.6/6.2/8.2
-- [RB/WR/TE] Dylan Sampson (RB, CLE) | wk 11.6 | ROS 9.4/g | val 288 | last games 12.9/7.8/7.7
-- [K] Ka'imi Fairbairn (K, HOU) | wk 9.8 | ROS 9.8/g | val 219 | last games 17.0/7.0/6.0
-- [BE] Darren Waller (TE, CAR) | wk 7.2 | ROS 8.8/g | val 203 | last games 23.0/4.4/7.2
-- [D/ST] Giants D/ST (D/ST, NYG) | wk 7.0 | ROS 4.8/g | val 75 | last games 14.0/5.0/6.0
-- [BE] Mack Hollins (WR, NE) | wk 8.3 | ROS 8.2/g | val 11 | last games 0.0/12.6/9.8
+- [K] Ka'imi Fairbairn (K, HOU) | wk 9.8 | ROS 8.6/g | val 189 | last games 7.0/6.0/4.0
+- [BE] Darren Waller (TE, CAR) | wk 7.2 | ROS 8.8/g | val 180 | last games 23.0/4.4/7.2
+- [WR] Josh Cameron (WR, JAX) | wk 11.7 | ROS 6.7/g | val 164 | last games 15.7/7.4/3.4
+- [D/ST] Giants D/ST (D/ST, NYG) | wk 6.8 | ROS 4.5/g | val 71 | last games 5.0/6.0/10.0
+- [BE] Mack Hollins (WR, NE) | wk 8.3 | ROS 8.2/g | val 12 | last games 0.0/12.6/9.8
 
 ### The Joker (6-5)
-- [WR] Amon-Ra St. Brown (WR, DET) | wk 17.8 | ROS 19.2/g | val 8721 | last games 25.8/14.7/21.6
-- [QB] Josh Allen (QB, BUF) | wk 18.1 | ROS 19.1/g | val 5710 | last games 22.3/12.2/3.5
-- [RB] D'Andre Swift (RB, CHI) | wk 14.0 | ROS 15.2/g | val 4646 | last games 3.1/11.9/29.2
-- [RB] Derrick Henry (RB, BAL) | wk 14.6 | ROS 15.1/g | val 4536 | last games 5.6/19.0/19.1
-- [TE] Isaiah Likely (TE, NYG) | wk 12.2 | ROS 14.1/g | val 4097 | last games 16.3/27.7/4.5
-- [BE] Jordyn Tyson (WR, NO) | wk 10.4 | ROS 9.5/g | val 1409 | last games 5.0/19.0/2.0
-- [WR] KC Concepcion (WR, CLE) | wk 12.8 | ROS 10.9/g | val 1372 | last games 6.7/18.8/11.7
-- [BE] Kyle Monangai (RB, CHI) | wk 7.8 | ROS 8.6/g | val 1125 | last games 0.0/1.8/15.9
-- [BE] Jacory Croskey-Merritt (RB, WSH) | wk 11.4 | ROS 9.1/g | val 919 | last games 0.0/0.0/15.7
-- [BE] Dalton Kincaid (TE, BUF) | wk 8.2 | ROS 7.7/g | val 819 | last games 7.8/0.0/3.3
-- [RB/WR/TE] Jakobi Meyers (WR, JAX) | wk 14.1 | ROS 10.5/g | val 806 | last games 10.5/6.4/12.5
-- [BE] DK Metcalf (WR, PIT) | wk 9.9 | ROS 10.6/g | val 698 | last games 15.4/1.2/12.6
-- [BE] Justice Hill (RB, BAL) | wk 9.4 | ROS 10.5/g | val 559 | last games 18.2/8.8/17.6
-- [K] Brandon Aubrey (K, DAL) | wk 10.4 | ROS 9.8/g | val 219 | last games 12.0/10.0/9.0
-- [D/ST] Jaguars D/ST (D/ST, JAX) | wk 6.8 | ROS 4.9/g | val 77 | last games 12.0/3.0/5.0
-- [BE] Packers D/ST (D/ST, GB) | wk 4.2 | ROS 4.1/g | val 59 | last games 11.0/4.0/2.0
+- [WR] Amon-Ra St. Brown (WR, DET) | wk 17.8 | ROS 19.2/g | val 8508 | last games 25.8/14.7/21.6
+- [QB] Josh Allen (QB, BUF) | wk 18.1 | ROS 19.1/g | val 5712 | last games 22.3/12.2/3.5
+- [RB] D'Andre Swift (RB, CHI) | wk 14.0 | ROS 15.2/g | val 4724 | last games 3.1/11.9/29.2
+- [RB] Derrick Henry (RB, BAL) | wk 14.6 | ROS 14.5/g | val 4422 | last games 19.0/19.1/2.0
+- [TE] Isaiah Likely (TE, NYG) | wk 12.2 | ROS 13.8/g | val 3996 | last games 16.3/27.7/4.5
+- [BE] Jordyn Tyson (WR, NO) | wk 9.9 | ROS 9.3/g | val 1585 | last games 19.0/2.0/5.2
+- [WR] KC Concepcion (WR, CLE) | wk 12.4 | ROS 10.9/g | val 1318 | last games 6.7/18.8/11.7
+- [BE] Kyle Monangai (RB, CHI) | wk 7.8 | ROS 8.6/g | val 1132 | last games 0.0/1.8/15.9
+- [RB/WR/TE] Jakobi Meyers (WR, JAX) | wk 14.1 | ROS 9.9/g | val 964 | last games 6.4/12.5/3.9
+- [BE] Jacory Croskey-Merritt (RB, WSH) | wk 11.4 | ROS 9.1/g | val 858 | last games 0.0/0.0/15.7
+- [BE] Dalton Kincaid (TE, BUF) | wk 8.2 | ROS 7.7/g | val 832 | last games 7.8/0.0/3.3
+- [BE] DK Metcalf (WR, PIT) | wk 9.9 | ROS 10.6/g | val 654 | last games 15.4/1.2/12.6
+- [BE] Justice Hill (RB, BAL) | wk 9.4 | ROS 9.8/g | val 521 | last games 8.8/17.6/9.3
+- [K] Brandon Aubrey (K, DAL) | wk 10.4 | ROS 9.8/g | val 229 | last games 12.0/10.0/9.0
+- [D/ST] Jaguars D/ST (D/ST, JAX) | wk 6.7 | ROS 4.8/g | val 78 | last games 3.0/5.0/10.0
+- [BE] Packers D/ST (D/ST, GB) | wk 4.2 | ROS 4.1/g | val 62 | last games 11.0/4.0/2.0
 
 ### Team Underdog (4-7)
-- [WR] Justin Jefferson (WR, MIN) | wk 20.1 | ROS 16.4/g | val 6743 | last games 8.8/16.4/13.7
-- [WR] Tee Higgins (WR, CIN) | wk 13.5 | ROS 16.7/g | val 5740 | STATUS QUESTIONABLE - Hamstring | last games 20.2/11.6/12.3
-- [RB] Kyren Williams (RB, LAR) | wk 16.8 | ROS 14.1/g | val 3679 | last games 9.1/5.2/16.5
-- [RB] Tony Pollard (RB, TEN) | wk 14.3 | ROS 17.6/g | val 3315 | last games 28.7/23.9/11.0
-- [QB] Jared Goff (QB, DET) | wk 16.9 | ROS 18.0/g | val 1688 | last games 20.4/20.4/15.8
-- [RB/WR/TE] Stefon Diggs (WR, WSH) | wk 12.6 | ROS 12.5/g | val 1644 | last games 8.1/20.3/8.5
-- [TE] Tucker Kraft (TE, GB) | wk 9.2 | ROS 7.7/g | val 1095 | last games 1.9/2.9/3.4
-- [BE] Jalen Coker (WR, CAR) | wk 9.0 | ROS 8.7/g | val 800 | last games 6.6/0.3/8.7
-- [BE] Mike Gesicki (TE, CIN) | wk 7.6 | ROS 7.5/g | val 460 | last games 3.1/1.9/12.7
-- [BE] Treylon Burks (WR, WSH) | wk 7.5 | ROS 6.2/g | val 409 | last games 0.0/4.7/5.0
-- [BE] Alvin Kamara (RB, NO) | wk 4.9 | ROS 7.8/g | val 374 | last games 7.9/16.4/7.2
-- [K] Tyler Bass (K, BUF) | wk 10.3 | ROS 11.6/g | val 282 | last games 7.0/17.0/11.0
-- [BE] RJ Harvey (RB, DEN) | wk 0.0 | ROS 3.1/g | val 150 | STATUS INJURY_RESERVE | last games 0.0/0.0/0.0
-- [BE] Lamar Jackson (QB, BAL) | wk 0.0 | ROS 7.1/g | val 142 | STATUS INJURY_RESERVE - Thumb Surgery | last games 0.0/0.0/0.0
-- [BE] Tyjae Spears (RB, TEN) | wk 0.0 | ROS 2.0/g | val 140 | STATUS INJURY_RESERVE | last games 0.0/3.8/0.0
-- [D/ST] Steelers D/ST (D/ST, PIT) | wk 6.3 | ROS 5.9/g | val 102 | last games -7.0/7.0/26.0
+- [WR] Justin Jefferson (WR, MIN) | wk 20.1 | ROS 15.8/g | val 6862 | last games 16.4/13.7/3.7
+- [BE] Tee Higgins (WR, CIN) | wk 0.0 | ROS 12.7/g | val 4666 | STATUS OUT - Hamstring | last games 20.2/11.6/12.3
+- [RB] Kyren Williams (RB, LAR) | wk 16.8 | ROS 14.1/g | val 3473 | last games 9.1/5.2/16.5
+- [RB] Tony Pollard (RB, TEN) | wk 14.3 | ROS 15.5/g | val 3184 | last games 23.9/11.0/5.8
+- [WR] Stefon Diggs (WR, WSH) | wk 12.6 | ROS 12.5/g | val 1652 | last games 8.1/20.3/8.5
+- [QB] Jared Goff (QB, DET) | wk 16.9 | ROS 18.0/g | val 1498 | last games 20.4/20.4/15.8
+- [TE] Tucker Kraft (TE, GB) | wk 9.2 | ROS 7.7/g | val 1055 | last games 1.9/2.9/3.4
+- [BE] Jalen Coker (WR, CAR) | wk 9.0 | ROS 8.7/g | val 789 | last games 6.6/0.3/8.7
+- [BE] Treylon Burks (WR, WSH) | wk 7.5 | ROS 6.2/g | val 474 | last games 0.0/4.7/5.0
+- [RB/WR/TE] Mike Gesicki (TE, CIN) | wk 9.6 | ROS 7.5/g | val 452 | last games 3.1/1.9/12.7
+- [BE] Alvin Kamara (RB, NO) | wk 6.6 | ROS 7.9/g | val 377 | last games 7.9/16.4/7.2
+- [K] Tyler Bass (K, BUF) | wk 10.3 | ROS 11.6/g | val 296 | last games 7.0/17.0/11.0
+- [BE] RJ Harvey (RB, DEN) | wk 0.0 | ROS 3.1/g | val 166 | STATUS INJURY_RESERVE | last games 0.0/0.0/0.0
+- [BE] Lamar Jackson (QB, BAL) | wk 0.0 | ROS 7.1/g | val 151 | STATUS INJURY_RESERVE - Thumb Surgery | last games 0.0/0.0/0.0
+- [BE] Tyjae Spears (RB, TEN) | wk 0.0 | ROS 2.0/g | val 141 | STATUS INJURY_RESERVE | last games 0.0/3.8/0.0
+- [D/ST] Steelers D/ST (D/ST, PIT) | wk 6.2 | ROS 5.8/g | val 104 | last games -7.0/7.0/26.0
 
 ### George's Fight Night (5-6)
-- [WR] Jaxon Smith-Njigba (WR, SEA) | wk 21.6 | ROS 22.8/g | val 10242 | last games 23.8/12.1/31.1
-- [RB] Javonte Williams (RB, DAL) | wk 17.1 | ROS 17.7/g | val 5878 | last games 7.7/24.1/33.3
-- [WR] Matthew Golden (WR, GB) | wk 16.7 | ROS 17.0/g | val 5157 | last games 32.4/12.0/4.9
-- [RB] Quinshon Judkins (RB, CLE) | wk 15.5 | ROS 11.5/g | val 2406 | last games 6.9/5.5/16.1
-- [BE] Tyler Warren (TE, IND) | wk 7.5 | ROS 7.5/g | val 1075 | last games 8.4/2.4/3.2
-- [RB/WR/TE] Antonio Williams (WR, WSH) | wk 11.5 | ROS 11.2/g | val 994 | last games 5.5/12.2/21.2
-- [BE] Jeremiyah Love (RB, ARI) | wk 0.0 | ROS 3.6/g | val 969 | STATUS INJURY_RESERVE | last games 0.0/0.0/0.0
+- [WR] Jaxon Smith-Njigba (WR, SEA) | wk 21.1 | ROS 22.7/g | val 10083 | last games 23.8/12.1/31.1
+- [RB] Javonte Williams (RB, DAL) | wk 17.1 | ROS 17.7/g | val 5697 | last games 7.7/24.1/33.3
+- [WR] Matthew Golden (WR, GB) | wk 16.7 | ROS 17.0/g | val 5220 | last games 32.4/12.0/4.9
+- [RB] Quinshon Judkins (RB, CLE) | wk 15.7 | ROS 11.5/g | val 2385 | last games 6.9/5.5/16.1
+- [BE] Tyler Warren (TE, IND) | wk 7.5 | ROS 6.8/g | val 1095 | last games 2.4/3.2/1.6
+- [BE] Jeremiyah Love (RB, ARI) | wk 0.0 | ROS 3.6/g | val 1024 | STATUS INJURY_RESERVE | last games 0.0/0.0/0.0
+- [RB/WR/TE] Antonio Williams (WR, WSH) | wk 11.5 | ROS 11.2/g | val 963 | last games 5.5/12.2/21.2
+- [TE] Chig Okonkwo (TE, WSH) | wk 9.4 | ROS 8.9/g | val 531 | last games 11.7/6.4/10.6
 - [BE] Omar Cooper Jr. (WR, NYJ) | wk 0.0 | ROS 6.6/g | val 514 | STATUS OUT | last games 13.8/0.0/0.0
-- [TE] Chig Okonkwo (TE, WSH) | wk 9.4 | ROS 8.9/g | val 503 | last games 11.7/6.4/10.6
-- [QB] Matthew Stafford (QB, LAR) | wk 15.3 | ROS 13.8/g | val 489 | last games 11.2/19.8/3.6
-- [BE] Bryce Young (QB, CAR) | wk 14.2 | ROS 15.7/g | val 459 | last games 20.3/8.1/16.0
-- [BE] Ryan Flournoy (WR, DAL) | wk 8.0 | ROS 8.5/g | val 439 | last games 7.3/19.1/2.1
-- [BE] Samaje Perine (RB, CIN) | wk 8.5 | ROS 8.6/g | val 390 | last games 4.3/13.9/13.7
-- [BE] Tyler Allgeier (RB, ARI) | wk 8.3 | ROS 6.5/g | val 384 | last games 6.6/1.4/2.3
-- [K] Evan McPherson (K, CIN) | wk 8.7 | ROS 9.0/g | val 193 | last games 13.0/7.0/10.0
-- [D/ST] Chiefs D/ST (D/ST, KC) | wk 5.1 | ROS 5.5/g | val 92 | last games 9.0/8.0/11.0
+- [QB] Matthew Stafford (QB, LAR) | wk 15.3 | ROS 13.8/g | val 474 | last games 11.2/19.8/3.6
+- [BE] Ryan Flournoy (WR, DAL) | wk 8.0 | ROS 8.5/g | val 426 | last games 7.3/19.1/2.1
+- [BE] Bryce Young (QB, CAR) | wk 14.2 | ROS 15.7/g | val 418 | last games 20.3/8.1/16.0
+- [BE] Samaje Perine (RB, CIN) | wk 8.8 | ROS 8.3/g | val 409 | last games 13.9/13.7/2.6
+- [BE] Tyler Allgeier (RB, ARI) | wk 8.3 | ROS 6.5/g | val 404 | last games 6.6/1.4/2.3
+- [K] Evan McPherson (K, CIN) | wk 8.4 | ROS 8.8/g | val 195 | last games 13.0/7.0/10.0
+- [D/ST] Chiefs D/ST (D/ST, KC) | wk 5.1 | ROS 5.5/g | val 96 | last games 9.0/8.0/11.0
 
 ### Tanking for Tua (1-10)
-- [RB] Chuba Hubbard (RB, CAR) | wk 17.0 | ROS 20.7/g | val 6809 | last games 13.6/34.2/26.0
-- [WR] Drake London (WR, ATL) | wk 14.2 | ROS 13.4/g | val 4641 | last games 1.8/11.8/16.9
-- [WR] Luther Burden III (WR, CHI) | wk 13.1 | ROS 12.3/g | val 3496 | last games 20.7/3.3/7.5
-- [BE] Carnell Tate (WR, TEN) | wk 11.8 | ROS 10.4/g | val 2070 | last games 0.0/0.0/13.8
+- [RB] Chuba Hubbard (RB, CAR) | wk 17.7 | ROS 20.7/g | val 6720 | last games 13.6/34.2/26.0
+- [WR] Drake London (WR, ATL) | wk 14.2 | ROS 13.4/g | val 4730 | last games 11.8/16.9/3.5
+- [WR] Luther Burden III (WR, CHI) | wk 13.1 | ROS 12.3/g | val 3412 | last games 20.7/3.3/7.5
 - [RB] Omarion Hampton (RB, LAC) | wk 14.0 | ROS 10.6/g | val 2069 | last games 6.0/17.5/10.3
-- [TE] Harold Fannin Jr. (TE, CLE) | wk 11.8 | ROS 12.5/g | val 1968 | last games 23.4/12.2/16.1
-- [RB/WR/TE] David Montgomery (RB, HOU) | wk 11.3 | ROS 9.2/g | val 1609 | last games 0.0/0.0/15.4
-- [BE] Travis Etienne Jr. (RB, NO) | wk 12.0 | ROS 9.5/g | val 1472 | last games 0.0/6.4/7.6
-- [BE] Jadarian Price (RB, SEA) | wk 8.0 | ROS 8.3/g | val 1099 | last games 5.7/11.8/11.4
-- [BE] Bo Nix (QB, DEN) | wk 14.1 | ROS 14.4/g | val 723 | last games 15.7/11.5/1.5
-- [BE] Woody Marks (RB, HOU) | wk 8.4 | ROS 7.6/g | val 644 | last games 8.4/7.5/0.0
-- [QB] Fernando Mendoza (QB, LV) | wk 16.1 | ROS 14.0/g | val 494 | last games 0.0/13.9/22.9
-- [BE] Drake Maye (QB, NE) | wk 0.0 | ROS 14.6/g | val 450 | STATUS OUT | last games 22.5/18.3/3.0
-- [K] Cam Little (K, JAX) | wk 12.6 | ROS 12.6/g | val 320 | last games 17.0/19.0/13.0
-- [BE] Texans D/ST (D/ST, HOU) | wk 7.1 | ROS 5.5/g | val 92 | last games 12.0/5.0/15.0
-- [D/ST] Commanders D/ST (D/ST, WSH) | wk 8.1 | ROS 3.2/g | val 40 | last games 5.0/4.0/3.0
+- [RB/WR/TE] Carnell Tate (WR, TEN) | wk 11.8 | ROS 10.4/g | val 1995 | last games 0.0/0.0/13.8
+- [TE] Harold Fannin Jr. (TE, CLE) | wk 11.5 | ROS 12.4/g | val 1943 | last games 23.4/12.2/16.1
+- [BE] Travis Etienne Jr. (RB, NO) | wk 11.1 | ROS 9.7/g | val 1492 | last games 6.4/7.6/5.0
+- [BE] David Montgomery (RB, HOU) | wk 11.3 | ROS 9.1/g | val 1485 | last games 0.0/15.4/2.1
+- [BE] Jadarian Price (RB, SEA) | wk 7.9 | ROS 8.3/g | val 1058 | last games 5.7/11.8/11.4
+- [BE] Bo Nix (QB, DEN) | wk 14.1 | ROS 14.4/g | val 724 | last games 15.7/11.5/1.5
+- [BE] Woody Marks (RB, HOU) | wk 8.4 | ROS 7.1/g | val 608 | last games 7.5/0.0/3.9
+- [QB] Fernando Mendoza (QB, LV) | wk 15.1 | ROS 13.9/g | val 529 | last games 0.0/13.9/22.9
+- [K] Cam Little (K, JAX) | wk 12.6 | ROS 11.2/g | val 280 | last games 19.0/13.0/2.0
+- [BE] J.J. McCarthy (QB, NYG) | wk 16.5 | ROS 13.9/g | val 224 | last games 17.1/14.2/9.7
+- [BE] Baker Mayfield (QB, TB) | wk 14.3 | ROS 11.8/g | val 206 | last games 1.4/7.7/19.1
+- [D/ST] Commanders D/ST (D/ST, WSH) | wk 8.0 | ROS 3.2/g | val 42 | last games 5.0/4.0/3.0
 
 ### Delbane Longschlong (6-5)
-- [RB] Jonathan Taylor (RB, IND) | wk 14.0 | ROS 13.2/g | val 4425 | last games 9.4/12.3/6.7
-- [RB] Ashton Jeanty (RB, LV) | wk 15.3 | ROS 15.8/g | val 4403 | last games 7.0/10.4/27.9
-- [QB] Brock Purdy (QB, SF) | wk 0.0 | ROS 18.0/g | val 2350 | STATUS OUT | last games 25.3/31.7/22.2
-- [WR] DeVonta Smith (WR, PHI) | wk 12.2 | ROS 15.4/g | val 2317 | STATUS QUESTIONABLE | last games 0.0/9.1/43.0
-- [TE] Sam LaPorta (TE, DET) | wk 10.8 | ROS 10.4/g | val 1525 | last games 2.6/9.2/14.4
-- [BE] Davante Adams (WR, LAR) | wk 0.0 | ROS 5.6/g | val 1237 | STATUS INJURY_RESERVE - Hamstring Surgery | last games 0.0/0.0/0.0
-- [RB/WR/TE] Aaron Jones Sr. (RB, MIN) | wk 10.3 | ROS 9.6/g | val 1112 | last games 3.1/12.5/11.3
-- [BE] Keenan Allen (WR, SF) | wk 6.0 | ROS 8.1/g | val 568 | last games 6.6/11.1/6.8
-- [BE] Tre Tucker (WR, LV) | wk 7.8 | ROS 8.4/g | val 382 | last games 9.5/1.9/7.0
-- [WR] Adonai Mitchell (WR, NYJ) | wk 10.9 | ROS 8.6/g | val 351 | last games 0.0/8.9/5.0
-- [K] Spencer Shrader (K, IND) | wk 9.6 | ROS 9.3/g | val 202 | last games 16.0/8.0/1.0
-- [BE] Brian Thomas Jr. (WR, JAX) | wk 11.7 | ROS 5.6/g | val 176 | last games 0.0/5.9/8.8
-- [BE] Devaughn Vele (WR, NO) | wk 8.3 | ROS 8.4/g | val 153 | last games 3.7/3.4/14.6
-- [D/ST] 49ers D/ST (D/ST, SF) | wk 7.5 | ROS 6.3/g | val 113 | last games 19.0/-1.0/14.0
-- [BE] DeMario Douglas (WR, NE) | wk 8.8 | ROS 9.4/g | val 101 | last games 16.6/15.2/1.4
-- [BE] Seahawks D/ST (D/ST, SEA) | wk 6.3 | ROS 5.7/g | val 97 | last games 1.0/10.0/12.0
+- [RB] Jonathan Taylor (RB, IND) | wk 14.0 | ROS 13.4/g | val 4529 | last games 12.3/6.7/12.5
+- [RB] Ashton Jeanty (RB, LV) | wk 15.7 | ROS 15.9/g | val 4511 | last games 7.0/10.4/27.9
+- [BE] Brock Purdy (QB, SF) | wk 0.0 | ROS 18.0/g | val 2365 | STATUS OUT | last games 25.3/31.7/22.2
+- [WR] DeVonta Smith (WR, PHI) | wk 12.2 | ROS 15.4/g | val 2345 | STATUS QUESTIONABLE | last games 0.0/9.1/43.0
+- [TE] Sam LaPorta (TE, DET) | wk 10.8 | ROS 10.4/g | val 1553 | last games 2.6/9.2/14.4
+- [BE] Davante Adams (WR, LAR) | wk 0.0 | ROS 5.6/g | val 1217 | STATUS INJURY_RESERVE - Hamstring Surgery | last games 0.0/0.0/0.0
+- [RB/WR/TE] Aaron Jones Sr. (RB, MIN) | wk 10.3 | ROS 9.2/g | val 1149 | last games 12.5/11.3/1.0
+- [BE] Adonai Mitchell (WR, NYJ) | wk 10.9 | ROS 8.5/g | val 400 | last games 8.9/5.0/1.7
+- [BE] Tre Tucker (WR, LV) | wk 8.2 | ROS 8.5/g | val 366 | last games 9.5/1.9/7.0
+- [QB] Deshaun Watson (QB, CLE) | wk 19.0 | ROS 14.7/g | val 285 | last games 11.2/0.0/21.4
+- [WR] Brian Thomas Jr. (WR, JAX) | wk 11.7 | ROS 5.4/g | val 214 | last games 0.0/5.9/8.8
+- [K] Spencer Shrader (K, IND) | wk 9.6 | ROS 8.3/g | val 179 | last games 8.0/1.0/5.0
+- [BE] Devaughn Vele (WR, NO) | wk 7.9 | ROS 8.1/g | val 156 | last games 3.4/14.6/2.9
+- [BE] DeMario Douglas (WR, NE) | wk 8.8 | ROS 9.4/g | val 141 | last games 16.6/15.2/1.4
+- [D/ST] 49ers D/ST (D/ST, SF) | wk 7.5 | ROS 6.3/g | val 118 | last games 19.0/-1.0/14.0
+- [BE] Seahawks D/ST (D/ST, SEA) | wk 6.5 | ROS 5.7/g | val 102 | last games 1.0/10.0/12.0
 
 ### F5 Bertnados (7-4)
-- [RB] Jahmyr Gibbs (RB, DET) | wk 25.6 | ROS 30.5/g | val 10803 | last games 44.2/27.8/48.2
-- [BE] Brock Bowers (TE, LV) | wk 12.9 | ROS 16.0/g | val 6040 | STATUS QUESTIONABLE | last games 22.3/3.8/0.0
-- [QB] Joe Burrow (QB, CIN) | wk 24.3 | ROS 24.5/g | val 5203 | last games 29.5/33.2/19.9
-- [WR] Nico Collins (WR, HOU) | wk 15.2 | ROS 16.1/g | val 5022 | last games 15.5/24.4/14.8
-- [BE] Bhayshul Tuten (RB, JAX) | wk 0.0 | ROS 12.0/g | val 3388 | STATUS OUT | last games 8.9/20.3/8.3
-- [BE] Jordan Love (QB, GB) | wk 13.4 | ROS 17.8/g | val 1976 | last games 36.2/10.8/8.6
-- [WR] Rome Odunze (WR, CHI) | wk 10.9 | ROS 12.6/g | val 1493 | last games 16.0/8.5/26.7
-- [TE] T.J. Hockenson (TE, MIN) | wk 10.9 | ROS 9.6/g | val 1283 | last games 7.3/0.0/11.5
-- [RB/WR/TE] Deebo Samuel Sr. (WR, SF) | wk 10.1 | ROS 11.8/g | val 870 | last games 0.0/25.9/7.7
-- [BE] Caleb Douglas (WR, MIA) | wk 10.6 | ROS 10.0/g | val 573 | last games 13.0/10.1/5.0
-- [BE] Sione Vaki (RB, DET) | wk 4.1 | ROS 3.8/g | val 368 | last games 5.5/1.6/3.5
-- [K] Jake Bates (K, DET) | wk 9.6 | ROS 9.0/g | val 193 | last games 5.0/8.0/10.0
-- [RB] Mike Washington Jr. (RB, LV) | wk 7.0 | ROS 5.3/g | val 117 | last games -0.3/3.7/4.2
-- [D/ST] Buccaneers D/ST (D/ST, TB) | wk 6.2 | ROS 5.8/g | val 99 | last games 15.0/11.0/-1.0
-- [BE] Jets D/ST (D/ST, NYJ) | wk 6.4 | ROS 3.4/g | val 44 | last games 2.0/3.0/8.0
-- [BE] Romeo Doubs (WR, NE) | wk 0.0 | ROS 4.4/g | val 8 | STATUS INJURY_RESERVE | last games 0.0/0.0/0.0
+- [RB] Jahmyr Gibbs (RB, DET) | wk 25.6 | ROS 30.5/g | val 10798 | last games 44.2/27.8/48.2
+- [BE] Brock Bowers (TE, LV) | wk 0.0 | ROS 14.5/g | val 5767 | STATUS QUESTIONABLE | last games 22.3/3.8/0.0
+- [WR] Nico Collins (WR, HOU) | wk 15.2 | ROS 14.6/g | val 5164 | last games 24.4/14.8/2.8
+- [QB] Joe Burrow (QB, CIN) | wk 22.4 | ROS 22.7/g | val 5118 | last games 33.2/19.9/12.1
+- [BE] Bhayshul Tuten (RB, JAX) | wk 0.0 | ROS 12.0/g | val 3329 | STATUS OUT | last games 8.9/20.3/8.3
+- [BE] Jordan Love (QB, GB) | wk 13.4 | ROS 17.8/g | val 1841 | last games 36.2/10.8/8.6
+- [WR] Rome Odunze (WR, CHI) | wk 10.9 | ROS 12.6/g | val 1575 | last games 16.0/8.5/26.7
+- [TE] T.J. Hockenson (TE, MIN) | wk 10.9 | ROS 9.9/g | val 1315 | last games 0.0/11.5/11.1
+- [RB/WR/TE] Deebo Samuel Sr. (WR, SF) | wk 9.9 | ROS 11.8/g | val 837 | last games 0.0/25.9/7.7
+- [BE] Caleb Douglas (WR, MIA) | wk 10.6 | ROS 10.0/g | val 585 | last games 13.0/10.1/5.0
+- [BE] Sione Vaki (RB, DET) | wk 4.1 | ROS 3.8/g | val 369 | last games 5.5/1.6/3.5
+- [K] Jake Bates (K, DET) | wk 9.6 | ROS 9.0/g | val 202 | last games 5.0/8.0/10.0
+- [RB] Mike Washington Jr. (RB, LV) | wk 7.4 | ROS 5.4/g | val 150 | last games -0.3/3.7/4.2
+- [D/ST] Buccaneers D/ST (D/ST, TB) | wk 6.3 | ROS 5.8/g | val 104 | last games 15.0/11.0/-1.0
+- [BE] Jets D/ST (D/ST, NYJ) | wk 6.3 | ROS 4.3/g | val 66 | last games 3.0/8.0/11.0
+- [BE] Romeo Doubs (WR, NE) | wk 0.0 | ROS 4.4/g | val 7 | STATUS INJURY_RESERVE | last games 0.0/0.0/0.0
 
 ### Get Kirked (5-6)
-- [WR] Ja'Marr Chase (WR, CIN) | wk 25.1 | ROS 23.4/g | val 9366 | last games 31.5/34.1/8.1
-- [RB] Bucky Irving (RB, TB) | wk 21.0 | ROS 20.3/g | val 6801 | last games 21.0/28.5/19.0
-- [WR] Chris Olave (WR, NO) | wk 14.5 | ROS 15.1/g | val 4937 | last games 16.8/6.0/19.2
-- [RB] Chase Brown (RB, CIN) | wk 16.2 | ROS 15.2/g | val 3822 | last games 10.5/28.3/8.6
-- [QB] Trevor Lawrence (QB, JAX) | wk 23.3 | ROS 18.9/g | val 2780 | last games 13.6/26.8/12.7
-- [RB/WR/TE] Jameson Williams (WR, DET) | wk 12.3 | ROS 13.1/g | val 2121 | last games 9.0/19.3/14.0
-- [BE] C.J. Stroud (QB, HOU) | wk 21.4 | ROS 21.5/g | val 1770 | last games 35.4/20.4/20.5
-- [BE] Kenny Gainwell (RB, TB) | wk 9.2 | ROS 9.3/g | val 577 | last games 14.0/10.6/9.9
-- [BE] Kyle Pitts Sr. (TE, ATL) | wk 8.4 | ROS 7.6/g | val 576 | last games 2.6/5.3/7.0
-- [BE] Khalil Shakir (WR, BUF) | wk 8.9 | ROS 9.7/g | val 555 | last games 7.5/15.3/6.3
-- [BE] Makai Lemon (WR, PHI) | wk 7.3 | ROS 7.8/g | val 547 | last games 12.1/1.3/16.1
-- [TE] Pat Freiermuth (TE, PIT) | wk 7.6 | ROS 7.8/g | val 270 | last games 11.5/9.0/1.1
-- [K] Jason Sanders (K, NYJ) | wk 10.2 | ROS 11.0/g | val 261 | last games 15.0/14.0/11.0
-- [BE] Rachaad White (RB, WSH) | wk 1.7 | ROS 4.0/g | val 215 | last games 6.9/6.2/0.0
-- [BE] Corey Kiner (RB, NE) | wk 6.3 | ROS 5.2/g | val 82 | last games 3.8/11.5/2.5
-- [D/ST] Bills D/ST (D/ST, BUF) | wk 4.1 | ROS 5.0/g | val 80 | last games 10.0/10.0/6.0
+- [WR] Ja'Marr Chase (WR, CIN) | wk 23.6 | ROS 20.4/g | val 9326 | last games 34.1/8.1/2.5
+- [RB] Bucky Irving (RB, TB) | wk 21.0 | ROS 20.3/g | val 6685 | last games 21.0/28.5/19.0
+- [WR] Chris Olave (WR, NO) | wk 13.8 | ROS 13.5/g | val 4957 | last games 6.0/19.2/1.9
+- [RB] Chase Brown (RB, CIN) | wk 16.4 | ROS 14.1/g | val 3754 | last games 28.3/8.6/0.6
+- [QB] Trevor Lawrence (QB, JAX) | wk 23.3 | ROS 17.8/g | val 2748 | last games 26.8/12.7/3.6
+- [RB/WR/TE] Jameson Williams (WR, DET) | wk 12.3 | ROS 13.1/g | val 2113 | last games 9.0/19.3/14.0
+- [BE] C.J. Stroud (QB, HOU) | wk 21.4 | ROS 18.4/g | val 1728 | last games 20.4/20.5/3.3
+- [BE] Kenny Gainwell (RB, TB) | wk 9.2 | ROS 9.3/g | val 639 | last games 14.0/10.6/9.9
+- [BE] Makai Lemon (WR, PHI) | wk 7.3 | ROS 7.8/g | val 591 | last games 12.1/1.3/16.1
+- [BE] Khalil Shakir (WR, BUF) | wk 8.9 | ROS 9.7/g | val 567 | last games 7.5/15.3/6.3
+- [BE] Kyle Pitts Sr. (TE, ATL) | wk 8.4 | ROS 7.4/g | val 546 | last games 2.6/5.3/7.0
+- [TE] Pat Freiermuth (TE, PIT) | wk 7.6 | ROS 7.8/g | val 285 | last games 11.5/9.0/1.1
+- [K] Jason Sanders (K, NYJ) | wk 10.2 | ROS 10.0/g | val 237 | last games 14.0/11.0/4.0
+- [BE] Rachaad White (RB, WSH) | wk 1.7 | ROS 4.0/g | val 199 | last games 6.9/6.2/0.0
+- [D/ST] Bills D/ST (D/ST, BUF) | wk 4.1 | ROS 5.0/g | val 83 | last games 10.0/10.0/6.0
+- [BE] Corey Kiner (RB, NE) | wk 6.3 | ROS 5.2/g | val 68 | last games 3.8/11.5/2.5
 
 ### Get Shucked (6-5)
-- [RB] Bijan Robinson (RB, ATL) | wk 17.8 | ROS 19.2/g | val 9235 | last games 7.6/26.7/17.7
-- [WR] George Pickens (WR, DAL) | wk 15.0 | ROS 18.2/g | val 4706 | last games 43.5/23.8/11.7
-- [RB] Breece Hall (RB, NYJ) | wk 13.8 | ROS 14.3/g | val 3542 | last games 11.7/14.8/19.0 | PROTECTED: Scored 19.0 last game
-- [WR] Mike Evans (WR, SF) | wk 11.5 | ROS 14.4/g | val 2920 | STATUS QUESTIONABLE - Achilles Tendinitis | last games 0.0/0.0/22.9 | PROTECTED: Scored 22.9 last game
-- [RB/WR/TE] Blake Corum (RB, LAR) | wk 13.8 | ROS 14.2/g | val 2660 | last games 11.8/20.9/28.5 | PROTECTED: Scored 28.5 last game
-- [QB] Dak Prescott (QB, DAL) | wk 19.5 | ROS 22.4/g | val 2620 | last games 34.4/35.9/25.5 | PROTECTED: Scored 25.5 last game
-- [TE] Colston Loveland (TE, CHI) | wk 2.6 | ROS 7.7/g | val 2237 | STATUS DOUBTFUL | last games 9.4/11.9/-0.5
-- [BE] Jaylen Waddle (WR, DEN) | wk 10.2 | ROS 9.6/g | val 1100 | last games 3.2/9.1/10.3
-- [BE] Braelon Allen (RB, NYJ) | wk 8.2 | ROS 8.5/g | val 761 | last games 5.4/5.6/9.4 | PROTECTED: Handcuff to Breece Hall
-- [BE] Jordan Mason (RB, MIN) | wk 11.5 | ROS 8.1/g | val 660 | last games 6.2/5.9/4.7
-- [BE] Brenton Strange (TE, JAX) | wk 9.3 | ROS 7.6/g | val 510 | last games 4.2/8.9/4.6
-- [BE] Tyler Shough (QB, NO) | wk 14.5 | ROS 15.6/g | val 462 | last games 19.7/10.0/14.3
-- [BE] Jordan Addison (WR, MIN) | wk 0.0 | ROS 6.4/g | val 282 | STATUS OUT | last games 4.8/0.0/0.0
-- [K] Chris Boswell (K, PIT) | wk 10.3 | ROS 9.9/g | val 222 | last games 5.0/13.0/10.0
-- [BE] Bears D/ST (D/ST, CHI) | wk 3.7 | ROS 4.9/g | val 77 | last games 13.0/15.0/-4.0
-- [D/ST] Browns D/ST (D/ST, CLE) | wk 6.5 | ROS 3.8/g | val 53 | last games 2.0/8.0/5.0
+- [RB] Bijan Robinson (RB, ATL) | wk 17.8 | ROS 19.8/g | val 9453 | last games 26.7/17.7/15.9
+- [WR] George Pickens (WR, DAL) | wk 15.0 | ROS 18.2/g | val 4646 | last games 43.5/23.8/11.7
+- [RB] Breece Hall (RB, NYJ) | wk 13.8 | ROS 13.8/g | val 3334 | last games 11.7/14.8/19.0 | PROTECTED: Scored 19.0 last game
+- [WR] Mike Evans (WR, SF) | wk 11.3 | ROS 14.3/g | val 2918 | STATUS QUESTIONABLE - Achilles Tendinitis | last games 0.0/0.0/22.9 | PROTECTED: Scored 22.9 last game
+- [RB/WR/TE] Blake Corum (RB, LAR) | wk 13.8 | ROS 14.2/g | val 2716 | last games 11.8/20.9/28.5 | PROTECTED: Scored 28.5 last game
+- [QB] Dak Prescott (QB, DAL) | wk 19.5 | ROS 22.4/g | val 2675 | last games 34.4/35.9/25.5 | PROTECTED: Scored 25.5 last game
+- [TE] Colston Loveland (TE, CHI) | wk 2.6 | ROS 7.7/g | val 2094 | STATUS DOUBTFUL | last games 9.4/11.9/-0.5
+- [BE] Jaylen Waddle (WR, DEN) | wk 10.2 | ROS 9.6/g | val 1000 | last games 3.2/9.1/10.3
+- [BE] Braelon Allen (RB, NYJ) | wk 8.2 | ROS 8.5/g | val 743 | last games 5.4/5.6/9.4 | PROTECTED: Handcuff to Breece Hall
+- [BE] Jordan Mason (RB, MIN) | wk 11.5 | ROS 7.5/g | val 680 | last games 5.9/4.7/1.1
+- [BE] Brenton Strange (TE, JAX) | wk 9.3 | ROS 7.4/g | val 516 | last games 8.9/4.6/3.6
+- [BE] Tyler Shough (QB, NO) | wk 13.7 | ROS 13.8/g | val 464 | last games 10.0/14.3/3.2
+- [BE] Jordan Addison (WR, MIN) | wk 0.0 | ROS 6.4/g | val 251 | STATUS OUT | last games 4.8/0.0/0.0
+- [K] Chris Boswell (K, PIT) | wk 10.3 | ROS 9.9/g | val 233 | last games 5.0/13.0/10.0
+- [BE] Bears D/ST (D/ST, CHI) | wk 3.7 | ROS 4.9/g | val 81 | last games 13.0/15.0/-4.0
+- [D/ST] Browns D/ST (D/ST, CLE) | wk 6.6 | ROS 3.8/g | val 55 | last games 2.0/8.0/5.0
 
 ### Kelce's McBride (6-5)
-- [RB] James Cook III (RB, BUF) | wk 14.2 | ROS 18.3/g | val 7627 | last games 21.7/17.2/19.5
-- [TE] Trey McBride (TE, ARI) | wk 14.4 | ROS 14.7/g | val 5414 | last games 12.4/8.7/14.8
-- [RB] Jonah Coleman (RB, DEN) | wk 16.9 | ROS 18.0/g | val 5392 | last games 18.8/34.9/15.2
-- [BE] Christian Watson (WR, GB) | wk 12.0 | ROS 15.9/g | val 5329 | STATUS QUESTIONABLE | last games 30.1/6.7/16.5
-- [WR] Tetairoa McMillan (WR, CAR) | wk 13.4 | ROS 14.2/g | val 3364 | last games 15.6/6.5/19.1
+- [RB] James Cook III (RB, BUF) | wk 14.2 | ROS 18.3/g | val 7757 | last games 21.7/17.2/19.5
+- [BE] Christian Watson (WR, GB) | wk 12.0 | ROS 15.9/g | val 5461 | STATUS QUESTIONABLE | last games 30.1/6.7/16.5
+- [TE] Trey McBride (TE, ARI) | wk 14.4 | ROS 14.7/g | val 5405 | last games 12.4/8.7/14.8
+- [RB] Jonah Coleman (RB, DEN) | wk 16.9 | ROS 18.0/g | val 5270 | last games 18.8/34.9/15.2
+- [WR] Tetairoa McMillan (WR, CAR) | wk 13.4 | ROS 14.2/g | val 3264 | last games 15.6/6.5/19.1
 - [QB] Patrick Mahomes (QB, KC) | wk 17.6 | ROS 20.2/g | val 2652 | last games 35.4/25.0/7.2
-- [WR] Ladd McConkey (WR, LAC) | wk 11.8 | ROS 9.8/g | val 1608 | last games 0.0/0.0/20.7
-- [BE] Kimani Vidal (RB, LAC) | wk 10.0 | ROS 6.0/g | val 730 | last games 4.6/3.4/7.4
-- [BE] Demarcus Robinson (WR, SF) | wk 0.0 | ROS 6.2/g | val 409 | last games 5.2/0.0/0.0
-- [RB/WR/TE] Tank Dell (WR, HOU) | wk 10.2 | ROS 9.3/g | val 402 | last games 20.5/5.1/5.7
-- [BE] Malik Washington (WR, MIA) | wk 8.6 | ROS 8.5/g | val 385 | last games 4.1/13.4/7.1
-- [K] Chase McLaughlin (K, TB) | wk 9.3 | ROS 9.1/g | val 196 | last games 12.0/10.0/3.0
-- [BE] Courtland Sutton (WR, DEN) | wk 7.4 | ROS 6.8/g | val 170 | last games 15.5/0.0/1.4
-- [BE] J.K. Dobbins (RB, DEN) | wk 0.0 | ROS 3.3/g | val 45 | last games 1.3/3.2/0.0
-- [D/ST] Bengals D/ST (D/ST, CIN) | wk 6.4 | ROS 3.3/g | val 42 | last games 3.0/5.0/0.0
-- [BE] De'Zhaun Stribling (WR, SF) | wk 0.0 | ROS 0.0/g | val 29 | STATUS INJURY_RESERVE | last games 0.0/0.0/0.0
+- [WR] Ladd McConkey (WR, LAC) | wk 11.8 | ROS 9.8/g | val 1731 | last games 0.0/0.0/20.7
+- [BE] Kimani Vidal (RB, LAC) | wk 10.0 | ROS 6.0/g | val 733 | last games 4.6/3.4/7.4
+- [BE] Demarcus Robinson (WR, SF) | wk 0.0 | ROS 6.2/g | val 474 | last games 5.2/0.0/0.0
+- [RB/WR/TE] Tank Dell (WR, HOU) | wk 10.2 | ROS 7.8/g | val 419 | last games 5.1/5.7/4.7
+- [BE] Malik Washington (WR, MIA) | wk 7.3 | ROS 8.0/g | val 359 | STATUS QUESTIONABLE | last games 13.4/7.1/3.3
+- [K] Chase McLaughlin (K, TB) | wk 9.3 | ROS 9.1/g | val 205 | last games 12.0/10.0/3.0
+- [BE] Courtland Sutton (WR, DEN) | wk 7.4 | ROS 6.8/g | val 154 | last games 15.5/0.0/1.4
+- [BE] J.K. Dobbins (RB, DEN) | wk 0.0 | ROS 3.3/g | val 67 | last games 1.3/3.2/0.0
+- [D/ST] Bengals D/ST (D/ST, CIN) | wk 6.7 | ROS 3.7/g | val 53 | last games 5.0/0.0/8.0
+- [BE] De'Zhaun Stribling (WR, SF) | wk 0.0 | ROS 0.0/g | val 31 | STATUS INJURY_RESERVE | last games 0.0/0.0/0.0
 
 ## Top free agents
-- Dameon Pierce (RB, PHI) | wk 0.0 | ROS 9.7/g | val 1501 | STATUS QUESTIONABLE | owned 7.93% | adds 48h 0
-- Emanuel Wilson (RB, SEA) | wk 0.0 | ROS 9.3/g | val 1409 | owned 14.37% | adds 48h 0
-- Audric Estime (RB, NO) | wk 0.0 | ROS 8.2/g | val 1167 | owned 13.92% | adds 48h 0
-- Elijah Mitchell (RB, PHI) | wk 0.0 | ROS 6.6/g | val 842 | owned 2.12% | adds 48h 0
-- Kendre Miller (RB, None) | wk 0.0 | ROS 6.4/g | val 804 | owned 5.08% | adds 48h 0
-- Ty Johnson (RB, BUF) | wk 5.1 | ROS 5.8/g | val 694 | owned 2.37% | adds 48h 0
-- AJ Barner (TE, SEA) | wk 7.7 | ROS 7.3/g | val 542 | owned 9.73% | adds 48h 0
-- Roman Wilson (WR, PIT) | wk 6.6 | ROS 7.3/g | val 523 | owned 6.75% | adds 48h 0
-- Darius Cooper (WR, PHI) | wk 8.3 | ROS 7.1/g | val 501 | owned 5.77% | adds 48h 0
-- Kalif Raymond (WR, CHI) | wk 7.2 | ROS 7.1/g | val 501 | owned 5.28% | adds 48h 0
-- Germie Bernard (WR, PIT) | wk 6.7 | ROS 7.2/g | val 482 | owned 37.68% | adds 48h 0
-- Pierre Strong Jr. (RB, None) | wk 0.0 | ROS 4.4/g | val 458 | owned 1.33% | adds 48h 0
-- Greg Dulcich (TE, MIA) | wk 7.5 | ROS 6.5/g | val 455 | owned 2.14% | adds 48h 0
-- Cade Otton (TE, TB) | wk 7.3 | ROS 6.4/g | val 445 | owned 3.88% | adds 48h 0
-- Tre' Harris (WR, LAC) | wk 6.5 | ROS 6.5/g | val 439 | owned 3.53% | adds 48h 0
-- Eli Raridon (TE, NE) | wk 7.0 | ROS 6.3/g | val 434 | owned 3.05% | adds 48h 0
-- Mason Taylor (TE, NYJ) | wk 6.1 | ROS 6.2/g | val 424 | owned 4.34% | adds 48h 0
-- Colby Parkinson (TE, LAR) | wk 7.0 | ROS 6.2/g | val 424 | owned 2.42% | adds 48h 0
-- Tez Johnson (WR, TB) | wk 5.5 | ROS 6.3/g | val 419 | STATUS QUESTIONABLE | owned 1.96% | adds 48h 0
-- Keaton Mitchell (RB, LAC) | wk 0.0 | ROS 4.1/g | val 412 | STATUS OUT | owned 7.8% | adds 48h 0
-- Jahan Dotson (WR, ATL) | wk 0.0 | ROS 6.2/g | val 409 | STATUS OUT | owned 2.61% | adds 48h 0
-- Rashod Bateman (WR, BAL) | wk 5.7 | ROS 6.1/g | val 399 | owned 6.76% | adds 48h 0
-- Brian Robinson Jr. (RB, ATL) | wk 0.0 | ROS 4.0/g | val 397 | STATUS INJURY_RESERVE | owned 14.21% | adds 48h 0
-- Darnell Washington (TE, PIT) | wk 6.0 | ROS 5.9/g | val 393 | owned 6.11% | adds 48h 0
-- Evan Engram (TE, DEN) | wk 6.6 | ROS 5.9/g | val 393 | owned 3.54% | adds 48h 44192
-- Michael Wilson (WR, ARI) | wk 0.0 | ROS 6.0/g | val 389 | STATUS INJURY_RESERVE | owned 35.97% | adds 48h 0
-- Rashid Shaheed (WR, SEA) | wk 6.3 | ROS 6.0/g | val 389 | owned 16.67% | adds 48h 0
-- Will Shipley (RB, PHI) | wk 4.8 | ROS 3.9/g | val 382 | owned 2.93% | adds 48h 0
-- Cooper Kupp (WR, SEA) | wk 5.2 | ROS 5.7/g | val 360 | owned 7.1% | adds 48h 0
-- Laquon Treadwell (WR, IND) | wk 6.2 | ROS 5.7/g | val 360 | owned 1.03% | adds 48h 0
-- De'Von Achane (RB, MIA) | wk 0.0 | ROS 3.7/g | val 353 | STATUS INJURY_RESERVE | owned 25.98% | adds 48h 0
-- Jaylen Wright (RB, MIA) | wk 5.9 | ROS 3.7/g | val 353 | owned 2.42% | adds 48h 0
-- Quentin Johnston (WR, LAC) | wk 6.9 | ROS 5.6/g | val 351 | owned 21.35% | adds 48h 0
-- Mark Andrews (TE, BAL) | wk 6.8 | ROS 6.9/g | val 350 | owned 57.6% | adds 48h 18738
-- Kyler Murray (QB, MIN) | wk 0.0 | ROS 12.3/g | val 348 | owned 24.66% | adds 48h 0
-- Gunnar Helm (TE, TEN) | wk 5.5 | ROS 5.4/g | val 344 | owned 2.28% | adds 48h 0
-- Cam Ward (QB, TEN) | wk 12.0 | ROS 14.6/g | val 336 | owned 26.75% | adds 48h 0
-- Kenyon Sadiq (TE, NYJ) | wk 5.2 | ROS 5.3/g | val 335 | owned 14.78% | adds 48h 0
-- Jalen Nailor (WR, LV) | wk 5.5 | ROS 5.2/g | val 314 | owned 2.75% | adds 48h 0
-- Jerry Jeudy (WR, CLE) | wk 8.5 | ROS 5.1/g | val 305 | owned 6.87% | adds 48h 0
+- Dameon Pierce (RB, PHI) | wk 0.0 | ROS 9.7/g | val 1508 | STATUS QUESTIONABLE | owned 7.93% | adds 48h 0
+- Emanuel Wilson (RB, SEA) | wk 0.0 | ROS 9.3/g | val 1416 | owned 14.14% | adds 48h 0
+- Elijah Mitchell (RB, PHI) | wk 0.0 | ROS 6.6/g | val 846 | owned 2.12% | adds 48h 0
+- Kendre Miller (RB, None) | wk 0.0 | ROS 6.4/g | val 808 | owned 4.98% | adds 48h 0
+- Ty Johnson (RB, BUF) | wk 5.1 | ROS 5.8/g | val 697 | owned 2.37% | adds 48h 0
+- Audric Estime (RB, NO) | wk 4.6 | ROS 5.3/g | val 609 | owned 13.45% | adds 48h 0
+- Roman Wilson (WR, PIT) | wk 6.6 | ROS 7.3/g | val 606 | owned 6.75% | adds 48h 0
+- Darius Cooper (WR, PHI) | wk 8.3 | ROS 7.1/g | val 581 | owned 5.78% | adds 48h 0
+- Kalif Raymond (WR, CHI) | wk 7.2 | ROS 7.1/g | val 581 | owned 5.28% | adds 48h 0
+- AJ Barner (TE, SEA) | wk 7.5 | ROS 7.3/g | val 534 | owned 10.15% | adds 48h 0
+- Drake Maye (QB, NE) | wk 0.0 | ROS 14.6/g | val 515 | STATUS OUT | owned 71.0% | adds 48h 0
+- Keenan Allen (WR, SF) | wk 5.9 | ROS 8.1/g | val 514 | owned 47.01% | adds 48h 0
+- Tre' Harris (WR, LAC) | wk 6.5 | ROS 6.5/g | val 509 | owned 3.44% | adds 48h 0
+- Tez Johnson (WR, TB) | wk 5.5 | ROS 6.3/g | val 486 | STATUS QUESTIONABLE | owned 1.92% | adds 48h 0
+- Jahan Dotson (WR, ATL) | wk 0.0 | ROS 6.2/g | val 474 | STATUS OUT | owned 2.55% | adds 48h 0
+- Germie Bernard (WR, PIT) | wk 6.7 | ROS 7.2/g | val 471 | owned 37.69% | adds 48h 0
+- Pierre Strong Jr. (RB, None) | wk 0.0 | ROS 4.4/g | val 460 | owned 1.31% | adds 48h 0
+- Michael Wilson (WR, ARI) | wk 0.0 | ROS 6.0/g | val 451 | STATUS INJURY_RESERVE | owned 35.64% | adds 48h 0
+- Rashid Shaheed (WR, SEA) | wk 6.2 | ROS 6.0/g | val 451 | owned 16.58% | adds 48h 0
+- Greg Dulcich (TE, MIA) | wk 7.5 | ROS 6.5/g | val 449 | owned 2.2% | adds 48h 0
+- Rashod Bateman (WR, BAL) | wk 5.7 | ROS 5.9/g | val 440 | owned 6.75% | adds 48h 0
+- A.J. Brown (WR, NE) | wk 0.0 | ROS 2.7/g | val 439 | STATUS INJURY_RESERVE - Hamstring | owned 76.76% | adds 48h 0
+- Cade Otton (TE, TB) | wk 7.3 | ROS 6.4/g | val 439 | owned 4.03% | adds 48h 0
+- Eli Raridon (TE, NE) | wk 7.0 | ROS 6.3/g | val 428 | owned 3.02% | adds 48h 0
+- Cooper Kupp (WR, SEA) | wk 5.1 | ROS 5.7/g | val 418 | owned 7.07% | adds 48h 0
+- Colby Parkinson (TE, LAR) | wk 7.0 | ROS 6.2/g | val 418 | owned 2.42% | adds 48h 0
+- Keaton Mitchell (RB, LAC) | wk 0.0 | ROS 4.1/g | val 414 | STATUS OUT | owned 7.66% | adds 48h 0
+- Mason Taylor (TE, NYJ) | wk 6.1 | ROS 6.1/g | val 408 | owned 4.24% | adds 48h 0
+- Quentin Johnston (WR, LAC) | wk 6.9 | ROS 5.6/g | val 407 | owned 21.26% | adds 48h 0
+- Brian Robinson Jr. (RB, ATL) | wk 0.0 | ROS 4.0/g | val 399 | STATUS INJURY_RESERVE | owned 14.1% | adds 48h 0
+- Kyler Murray (QB, MIN) | wk 0.0 | ROS 12.3/g | val 398 | owned 24.3% | adds 48h 0
+- Mark Andrews (TE, BAL) | wk 6.8 | ROS 6.9/g | val 397 | owned 57.06% | adds 48h 32868
+- Darnell Washington (TE, PIT) | wk 6.0 | ROS 5.9/g | val 388 | owned 6.11% | adds 48h 0
+- Evan Engram (TE, DEN) | wk 6.6 | ROS 5.9/g | val 388 | owned 3.54% | adds 48h 0
+- Will Shipley (RB, PHI) | wk 4.8 | ROS 3.9/g | val 384 | owned 2.93% | adds 48h 0
+- Jalen Nailor (WR, LV) | wk 7.0 | ROS 5.3/g | val 375 | owned 2.74% | adds 48h 0
+- De'Von Achane (RB, MIA) | wk 0.0 | ROS 3.7/g | val 355 | STATUS INJURY_RESERVE | owned 25.91% | adds 48h 0
+- Jaylen Wright (RB, MIA) | wk 5.9 | ROS 3.7/g | val 355 | owned 2.41% | adds 48h 0
+- Jerry Jeudy (WR, CLE) | wk 8.1 | ROS 5.0/g | val 343 | owned 7.16% | adds 48h 29790
+- Calvin Ridley (WR, TEN) | wk 5.4 | ROS 5.0/g | val 343 | owned 4.42% | adds 48h 0
