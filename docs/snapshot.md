@@ -1,5 +1,5 @@
 # Fantasy Front Office briefing: Get Shucked
-League: The Gridiron Throne | Week 14 | Updated 2026-12-14 05:52 UTC
+League: The Gridiron Throne | Week 14 | Updated 2026-12-14 06:45 UTC
 Scoring: PPR | Starting slots: QB x1, RB x2, WR x2, TE x1, D/ST x1, K x1, RB/WR/TE x1 | Bench 7
 Values: 'val' = market trade value (FantasyCalc, injury-adjusted). 'ROS' = projected points per game rest of season. 'wk' = this week's projection.
 
@@ -24,9 +24,9 @@ vs Get Kirked: projected 98.4 to 136.8
 - Start Brenton Strange (7.7) over Cade Otton (7.6)
 
 ## Waiver targets
-- Stream this week: Matt Gay (K, LV) | wk 9.0 | ROS 9.8/g | val 254 | adds 48h 154485 | drop Chris Boswell | ROS gain 0.1 | wk gain 0.3
-- Stream this week: Tyler Higbee (TE, LAR) | wk 6.9 | ROS 6.6/g | val 54 | adds 48h 149553 | drop Cardinals D/ST | ROS gain 0.0 | wk gain 0.0
-- Stream this week: Mark Andrews (TE, BAL) | wk 5.5 | ROS 5.3/g | val 91 | adds 48h 35883 | drop Cardinals D/ST | ROS gain 0.0 | wk gain 0.0
+- Stream this week: Matt Gay (K, LV) | wk 9.0 | ROS 9.8/g | val 254 | adds 48h 153805 | drop Chris Boswell | ROS gain 0.1 | wk gain 0.3
+- Stream this week: Tyler Higbee (TE, LAR) | wk 6.9 | ROS 6.6/g | val 54 | adds 48h 149382 | drop Cardinals D/ST | ROS gain 0.0 | wk gain 0.0
+- Stream this week: Mark Andrews (TE, BAL) | wk 5.5 | ROS 5.3/g | val 91 | adds 48h 35658 | drop Cardinals D/ST | ROS gain 0.0 | wk gain 0.0
 
 ## Trade ideas (engine-generated)
 - [Lean accept] with Rippin Darts in the Hamptons: send Breece Hall, Cam Ward for Rhamondre Stevenson | my lineup +4.7 ppg | their lineup -0.1 ppg | value -799
@@ -147,7 +147,7 @@ vs Get Kirked: projected 98.4 to 136.8
 - [RB/WR/TE] Stefon Diggs (WR, WSH) | wk 10.5 | ROS 10.6/g | val 1517 | last games 13.6/6.0/8.8
 - [BE] Jalen Coker (WR, CAR) | wk 11.2 | ROS 13.1/g | val 1282 | last games 28.2/2.0/17.0
 - [BE] RJ Harvey (RB, DEN) | wk 11.1 | ROS 11.6/g | val 1259 | last games 0.0/17.6/15.1
-- [TE] Tucker Kraft (TE, GB) | wk 0.0 | ROS 6.0/g | val 955 | STATUS OUT | last games 3.4/3.7/8.7
+- [TE] Tucker Kraft (TE, GB) | wk 6.6 | ROS 7.3/g | val 1158 | STATUS QUESTIONABLE | last games 3.4/3.7/8.7
 - [BE] Mike Gesicki (TE, CIN) | wk 6.6 | ROS 6.2/g | val 375 | last games 2.1/2.2/5.9
 - [BE] Brandon Aiyuk (WR, None) | wk 0.0 | ROS 5.9/g | val 290 | last games 0.0/0.0/0.0
 - [K] Tyler Bass (K, BUF) | wk 10.1 | ROS 9.6/g | val 246 | last games 11.0/7.0/4.0
@@ -311,7 +311,7 @@ vs Get Kirked: projected 98.4 to 136.8
 - Sam Darnold (QB, SEA) | wk 12.9 | ROS 13.8/g | val 419 | owned 38.81% | adds 48h 0
 - Michael Pittman Jr. (WR, PIT) | wk 4.5 | ROS 5.0/g | val 404 | owned 30.29% | adds 48h 0
 - Brian Robinson Jr. (RB, ATL) | wk 0.0 | ROS 4.0/g | val 397 | STATUS INJURY_RESERVE | owned 12.37% | adds 48h 0
-- Darnell Washington (TE, PIT) | wk 4.4 | ROS 5.5/g | val 378 | owned 4.37% | adds 48h 0
+- Darnell Washington (TE, PIT) | wk 4.4 | ROS 5.5/g | val 378 | owned 4.38% | adds 48h 0
 - Kendre Miller (RB, DAL) | wk 0.0 | ROS 3.8/g | val 367 | owned 3.55% | adds 48h 0
 - Kyler Murray (QB, MIN) | wk 0.0 | ROS 12.3/g | val 357 | owned 19.79% | adds 48h 0
 - Isaac TeSlaa (WR, DET) | wk 5.8 | ROS 4.6/g | val 356 | owned 1.37% | adds 48h 0
